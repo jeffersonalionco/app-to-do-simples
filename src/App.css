@@ -1,0 +1,70 @@
+.caixa-geral {
+  width: 560px;
+  max-width: 92%;
+  margin: 40px auto;
+  padding: 16px;
+  border: 1px solid #c9c9c9;
+  border-radius: 8px;
+  background: #fff;
+}
+
+h1 {
+  margin: 0 0 14px;
+  font-size: 28px;
+  text-align: center;
+}
+
+.area-add {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.area-add input {
+  flex: 1;
+  border: 1px solid #999;
+  border-radius: 4px;
+  padding: 8px;
+  font-size: 15px;
+}
+
+/* ajeita isso depoiz */
+.meu-botao {
+  border: 1px solid #444;
+  background: #ececec;
+  border-radius: 4px;
+  padding: 8px 10px;
+}
+
+.meu-botao:hover {
+  background: #dbdbdb;
+}
+
+.lista-tarefas {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #ddd;
+  margin-bottom: 9px;
+  padding: 9px;
+  border-radius: 4px;
+}
+
+.item span {
+  flex: 1;
+}
+
+.feito span {
+  text-decoration: line-through;
+  color: #091135;
+}
+
+.btn-remove {
+  background: #ff0000;
+}
